@@ -40,7 +40,7 @@
   "dependencies": {
     "@assistant-ui/core": "^0.3.44",
     "@assistant-ui/generative-ui": "^0.0.17",
-    "assistant-stream": "^0.3.64"
+    "assistant-stream": "^0.3.65"
   },
   "peerDependencies": {
     "@assistant-ui/store": "workspace:^",

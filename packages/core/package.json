@@ -77,7 +77,7 @@
   },
   "dependencies": {
     "assistant-cloud": "^0.3.3",
-    "assistant-stream": "^0.3.64",
+    "assistant-stream": "^0.3.65",
     "nanoid": "^6.0.2"
   },
   "optionalDevDependencies": {

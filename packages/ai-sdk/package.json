@@ -1,6 +1,6 @@
 {
   "name": "@assistant-ui/ai-sdk",
-  "version": "0.0.23",
+  "version": "0.0.24",
   "description": "Vercel AI SDK adapter for assistant-ui",
   "keywords": [
     "ai-sdk",
@@ -63,7 +63,7 @@
     "@assistant-ui/store": "^0.3.26",
     "@assistant-ui/tap": "^0.9.29",
     "assistant-cloud": "workspace:^",
-    "assistant-stream": "^0.3.62"
+    "assistant-stream": "^0.3.65"
   },
   "peerDependencies": {
     "@types/react": "*",

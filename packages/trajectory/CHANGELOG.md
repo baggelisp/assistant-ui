@@ -1,5 +1,13 @@
 # @assistant-ui/trajectory
 
+## 0.1.4
+
+### Patch Changes
+
+- [#11532](https://github.com/assistant-ui/assistant-ui/pull/11532) [`c7dff07`](https://github.com/assistant-ui/assistant-ui/commit/c7dff07ad4339494f01e71bd076d85c84387843c) - chore: update dependencies ([@Yonom](https://github.com/Yonom))
+- Updated dependencies [[`fe05461`](https://github.com/assistant-ui/assistant-ui/commit/fe05461a2eabe7a5c664c2d23d40048407b22b92)]:
+  - unist-util-statepatch@0.1.1
+
 ## 0.1.3
 
 ### Patch Changes

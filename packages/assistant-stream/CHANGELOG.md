@@ -1,5 +1,11 @@
 # assistant-stream
 
+## 0.3.65
+
+### Patch Changes
+
+- [#11555](https://github.com/assistant-ui/assistant-ui/pull/11555) [`cff4991`](https://github.com/assistant-ui/assistant-ui/commit/cff499122e187a2b90d567fb423e284d1de544f5) - fix: reject streamed state updates that would nest objects and arrays more than 512 levels deep, counting both the path and the value. ([@okisdev](https://github.com/okisdev))
+
 ## 0.3.64
 
 ### Patch Changes

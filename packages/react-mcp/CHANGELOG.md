@@ -1,5 +1,13 @@
 # @assistant-ui/react-mcp
 
+## 0.1.32
+
+### Patch Changes
+
+- [#11532](https://github.com/assistant-ui/assistant-ui/pull/11532) [`c7dff07`](https://github.com/assistant-ui/assistant-ui/commit/c7dff07ad4339494f01e71bd076d85c84387843c) - chore: update dependencies ([@Yonom](https://github.com/Yonom))
+- Updated dependencies [[`cff4991`](https://github.com/assistant-ui/assistant-ui/commit/cff499122e187a2b90d567fb423e284d1de544f5)]:
+  - assistant-stream@0.3.65
+
 ## 0.1.31
 
 ### Patch Changes

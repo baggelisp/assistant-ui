@@ -1,5 +1,11 @@
 # @assistant-ui/react-markdown
 
+## 0.14.30
+
+### Patch Changes
+
+- [#11532](https://github.com/assistant-ui/assistant-ui/pull/11532) [`c7dff07`](https://github.com/assistant-ui/assistant-ui/commit/c7dff07ad4339494f01e71bd076d85c84387843c) - chore: update dependencies ([@Yonom](https://github.com/Yonom))
+
 ## 0.14.29
 
 ### Patch Changes

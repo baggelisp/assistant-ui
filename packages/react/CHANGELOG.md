@@ -1,5 +1,17 @@
 # @assistant-ui/react
 
+## 0.15.46
+
+### Patch Changes
+
+- [#11560](https://github.com/assistant-ui/assistant-ui/pull/11560) [`131ee0b`](https://github.com/assistant-ui/assistant-ui/commit/131ee0ba73544e8c9e2daa58cf8ad13e3f7bb066) - feat: let desktop hosts serve MCP App documents through a local protocol with `sandbox.unsafeCreateLocalDocument`. SafeContentFrame remains the default. ([@okisdev](https://github.com/okisdev))
+
+- [#11532](https://github.com/assistant-ui/assistant-ui/pull/11532) [`c7dff07`](https://github.com/assistant-ui/assistant-ui/commit/c7dff07ad4339494f01e71bd076d85c84387843c) - chore: update dependencies ([@Yonom](https://github.com/Yonom))
+
+- [#11537](https://github.com/assistant-ui/assistant-ui/pull/11537) [`decb51b`](https://github.com/assistant-ui/assistant-ui/commit/decb51bb39347058d45a09f132ef2d67e15c3546) - fix: keep the published React and Next.js handler declarations usable with TypeScript 7.1 and update the bundled starter to the same compiler. ([@Yonom](https://github.com/Yonom))
+- Updated dependencies [[`cff4991`](https://github.com/assistant-ui/assistant-ui/commit/cff499122e187a2b90d567fb423e284d1de544f5)]:
+  - assistant-stream@0.3.65
+
 ## 0.15.45
 
 ### Patch Changes

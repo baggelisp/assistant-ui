@@ -1,5 +1,11 @@
 # @assistant-ui/eve
 
+## 0.0.33
+
+### Patch Changes
+
+- [#11532](https://github.com/assistant-ui/assistant-ui/pull/11532) [`c7dff07`](https://github.com/assistant-ui/assistant-ui/commit/c7dff07ad4339494f01e71bd076d85c84387843c) - fix: support tool calls from Eve 0.84 while preserving parent IDs from newer versions. ([@Yonom](https://github.com/Yonom))
+
 ## 0.0.32
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @assistant-ui/react-ai-sdk
 
+## 1.4.29
+
+### Patch Changes
+
+- Updated dependencies [[`c7dff07`](https://github.com/assistant-ui/assistant-ui/commit/c7dff07ad4339494f01e71bd076d85c84387843c)]:
+  - @assistant-ui/ai-sdk@0.0.24
+
 ## 1.4.28
 
 ### Patch Changes

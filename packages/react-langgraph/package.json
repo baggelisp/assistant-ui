@@ -41,7 +41,7 @@
     "@assistant-ui/core": "^0.3.44",
     "@assistant-ui/react-langchain": "^0.1.2",
     "assistant-cloud": "*",
-    "assistant-stream": "^0.3.64"
+    "assistant-stream": "^0.3.65"
   },
   "peerDependencies": {
     "@assistant-ui/store": "workspace:^",
